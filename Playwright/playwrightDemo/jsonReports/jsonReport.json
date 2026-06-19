@@ -1,0 +1,128 @@
+{
+  "config": {
+    "configFile": "/Users/leozhu/Desktop/BeaconfireStudent/lectures/playwrightDemo/playwright.config.ts",
+    "rootDir": "/Users/leozhu/Desktop/BeaconfireStudent/lectures/playwrightDemo/pomTest",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/leozhu/Desktop/BeaconfireStudent/lectures/playwrightDemo/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/Users/leozhu/Desktop/BeaconfireStudent/lectures/playwrightDemo/pomTest",
+        "testIgnore": [],
+        "testMatch": [
+          "fixtureDemo.test.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "dot",
+        {
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "jsonReports/jsonReport.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "3way",
+    "version": "1.60.0",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fixtureDemo.test.ts",
+      "file": "fixtureDemo.test.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "view my info",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 17,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 30826,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "1\n"
+                    },
+                    {
+                      "text": "2\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-06-17T17:15:50.589Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f67ac5d469d7c46fd752-457d1d63a222c016e798",
+          "file": "fixtureDemo.test.ts",
+          "line": 16,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-06-17T17:15:49.013Z",
+    "duration": 33491.41899999976,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
